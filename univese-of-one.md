@@ -21,7 +21,7 @@ it became an interesting thought to me that I'm kinda posting into a git, sorta 
 I actually want to try and make it even more awesome than this.
 it intrigues me to think that this can contain a whole interface into the things that I write.
 it may be kinda fun to think the idea through a bit and turn some (or maybe all?) of my repositories into an interface.
-	though what I don't like about that idea is that it would focus me into the past.
+	though what I don't like about that idea is that it would focus me into the past. 
 perhaps instead of that, I could give my repositories an interface only on some of these newer projects -- and just let the idea happen naturally.
 one of the funniest things about consciousness is to give it the idea that it is the universe -- and the weird thing is, it eventually figures it out.
-	finding out that you are everything is a completely diffrennt concept than relatively meesuring. 
+	finding out that you are everything is diffrennt from relatively meesuring. 
